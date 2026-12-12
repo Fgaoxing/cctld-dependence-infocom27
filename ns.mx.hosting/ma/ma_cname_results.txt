@@ -22,7 +22,7 @@ zhua.ma CNAME vxin6uh.cstack218.cname.hosts.topvps.top.
 86222.ma CNAME xt_skip.outgedns770.com.
 5138.ma CNAME defendr.olns.vip.
 25134.ma CNAME xt_skip.outgedns770.com.
-tiao.ma CNAME vercel.cdn.yt-blog.top.
+tiao.ma CNAME vercel.cdn.fgx0.cn.
 631.ma CNAME kyh42rpg-u.ai2cachecdns.com.
 6547.ma CNAME nonoedge.eens.eu.
 623.ma CNAME kbxea9jv-u.suyunfastcache.com.
@@ -77,7 +77,7 @@ myc.ma CNAME mc.dmgmao.com.
 junfei.ma CNAME pinpai.yongdns.com.
 74401.ma CNAME xt_skip.outgedns770.com.
 51992.ma CNAME skyedge.bofa36457562bofa.com.
-shoukuan.ma CNAME vercel.cdn.yt-blog.top.
+shoukuan.ma CNAME vercel.cdn.fgx0.cn.
 53406.ma CNAME xt_skip.outgedns770.com.
 labna.ma CNAME sinkhole.paloaltonetworks.com.
 25858.ma CNAME 15bba461.qcnodecd.com.

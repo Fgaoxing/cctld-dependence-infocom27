@@ -304,7 +304,7 @@ url.gname.net
 use.im.cdn.dnsv1.com
 v6s25dkz.aisdun-cname.com
 vefoleza.ccname.org
-vercel.cdn.yt-blog.top
+vercel.cdn.fgx0.cn
 vern.lzzxt.com
 vns.b1366.com
 vo2.hj-shield.org

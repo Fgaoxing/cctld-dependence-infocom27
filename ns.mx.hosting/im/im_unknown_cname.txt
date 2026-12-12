@@ -154,7 +154,7 @@ k77.im  CNAME  302.paike567.top
 221.im  CNAME  1bnew.1bcname.com
 91cg.im  CNAME  default.accelerate.www.aliyuncname.xyz
 hue.im  CNAME  hk.sweetdaemon.com
-bone.im  CNAME  vercel.cdn.yt-blog.top
+bone.im  CNAME  vercel.cdn.fgx0.cn
 jobboard.im  CNAME  eajobsboard.herokuapp.com
 zerotwo.im  CNAME  cloudfiare.top
 in8.im  CNAME  80cc7c95.chpsz.cn

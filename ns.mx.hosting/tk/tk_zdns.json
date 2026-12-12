@@ -15,7 +15,7 @@
 {"name":"40a33068-40a8-42fc-a56f-0ce28931eec6.cname.koyeb.app","results":{"ALOOKUP":{"data":{"ipv4_addresses":["172.66.172.174","104.20.31.27"]},"duration":0.013938264,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}
 {"name":"www.scade.tk.cdn.cloudflare.net","results":{"ALOOKUP":{"data":{"ipv4_addresses":["104.21.62.66","172.67.221.12"]},"duration":0.013635081,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}
 {"name":"home.honjo.tk","results":{"ALOOKUP":{"data":{"ipv4_addresses":["153.205.239.191"]},"duration":0.018534968,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}
-{"name":"vercel.cdn.yt-blog.top","results":{"ALOOKUP":{"data":{"ipv4_addresses":["18.178.194.147"]},"duration":0.055103681,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}
+{"name":"vercel.cdn.fgx0.cn","results":{"ALOOKUP":{"data":{"ipv4_addresses":["18.178.194.147"]},"duration":0.055103681,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}
 {"name":"cloudflare.182682.xyz","results":{"ALOOKUP":{"data":{"ipv4_addresses":["104.17.25.173","104.16.250.22","104.21.224.5","104.21.227.134","104.18.185.26"]},"duration":0.055606635,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}
 {"name":"ming.tk.eo.dnse4.com","results":{"ALOOKUP":{"data":{"ipv4_addresses":["43.159.98.32","43.159.99.31"]},"duration":0.056190202,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}
 {"name":"wky1.scott.tk","results":{"ALOOKUP":{"data":{"ipv4_addresses":["115.230.190.177"]},"duration":0.05705935,"status":"NOERROR","timestamp":"2025-12-01T05:51:54Z"}}}

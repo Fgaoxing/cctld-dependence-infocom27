@@ -154,7 +154,7 @@
 1	www.poppin.im
 1	8es2rn4a.xingyusupercdn.com
 1	hk.sweetdaemon.com
-1	vercel.cdn.yt-blog.top
+1	vercel.cdn.fgx0.cn
 1	eajobsboard.herokuapp.com
 1	cloudfiare.top
 1	wd78t9es.aisdun-cname.com

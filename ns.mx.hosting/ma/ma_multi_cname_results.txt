@@ -15,7 +15,7 @@ c7hz4ebn-u.vipcdnspeed.com CNAME dgu4b8vw.n.cdnsmartcache.vip.
 dgbpv294-u.aistreamcdn.com CNAME 4d2rmev8.n.cdnsmartcache.vip.
 ruc6sgw9-u.xingyusupercdn.com CNAME mtvuzhdp.n.cdnsmartcache.vip.
 defendr.olns.vip CNAME 7cx4bauh.n.ttge.ru.
-vercel.cdn.yt-blog.top CNAME cname.vercel-dns.com.
+vercel.cdn.fgx0.cn CNAME cname.vercel-dns.com.
 kyh42rpg-u.ai2cachecdns.com CNAME xfv3hk9e.n.cdnsmartcache.vip.
 kbxea9jv-u.suyunfastcache.com CNAME pqged8zj.n.cdnsmartcache.vip.
 634q9rsx-u.nicealtimecdn.com CNAME fu9ke7ng.n.cdnsmartcache.vip.

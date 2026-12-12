@@ -3,7 +3,7 @@
 5	defendr.olns.vip
 3	nonoedge.eens.eu
 3	custom.youcan.shop
-2	vercel.cdn.yt-blog.top
+2	vercel.cdn.fgx0.cn
 2	sinkhole.paloaltonetworks.com
 2	15bba461.qcnodecd.com
 2	amg301.iins.nl

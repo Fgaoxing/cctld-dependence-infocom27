@@ -33,7 +33,7 @@
 1	a-naydenov.github.io
 1	s242.xrea.com
 1	fcdns.eu.org
-1	vercel.cdn.yt-blog.top
+1	vercel.cdn.fgx0.cn
 1	40a33068-40a8-42fc-a56f-0ce28931eec6.cname.koyeb.app
 1	elatel.de
 1	57867-3-619caf-01.services.oktawave.com

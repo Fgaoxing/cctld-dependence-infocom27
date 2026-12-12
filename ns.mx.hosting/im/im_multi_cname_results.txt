@@ -39,7 +39,7 @@ d9mjyseb.sa88566.com CNAME zs8rdeaq.n.sa88566.com.
 e4wsj86k.78999a.com CNAME mny6rpq5.n.88858y.com.
 8es2rn4a.xingyusupercdn.com CNAME kdgs57uj.n.cdnsmartcache.vip.
 hk.sweetdaemon.com CNAME cn-hongkong-1.sweetdaemon.com.
-vercel.cdn.yt-blog.top CNAME cname.vercel-dns.com.
+vercel.cdn.fgx0.cn CNAME cname.vercel-dns.com.
 eajobsboard.herokuapp.com CNAME va01.ingress.herokuapp.com.
 82dvecfz-u.vip8888.sped-ssss-pppp-eeee-dddd.com CNAME 9kqtxgju.n.sped-ssss-pppp-eeee-dddd.com.
 wd78t9es.aisdun-cname.com CNAME c74mjdhs.n.aisdun-cname.com.

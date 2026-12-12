@@ -8,7 +8,7 @@
 2	dnsv1.com
 2	xingyusupercdn.com
 2	aistreamcdn.com
-2	yt-blog.top
+2	fgx0.cn
 2	paloaltonetworks.com
 2	qcnodecd.com
 2	iins.nl
